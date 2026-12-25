@@ -1,0 +1,6 @@
+{
+  "name": "Merry Christmas, Mama Joy",
+  "description": "A warm, interactive holiday letter addressed to Mary Joy Cortez from Xyrelle Rafael Cortez, woven with 11 alternating family photographs, gentle falling snow, and chill Christmas pop music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
